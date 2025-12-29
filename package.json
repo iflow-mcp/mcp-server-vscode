@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-vscode",
+  "name": "@iflow-mcp/malvex_mcp-server-vscode",
   "displayName": "MCP Server for VS Code",
   "description": "VS Code extension that provides an MCP server for AI assistants to interact with your development environment",
   "version": "0.1.0",
